@@ -1,13 +1,13 @@
 {% set name = "datacommons_pandas" %}
-{% set version = "0.0.3" %}
+{% set version = "0.0.4" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2cc4db8e6d79c72fd46fa860f6489778f059c500c1c75b66288487dd7b0c139c
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 99423f23f49e6e3f95ca787ddc991561525acf9eb3d48dafada41951a6193a1f
 
 build:
   noarch: python
